@@ -1,3 +1,4 @@
+import sys
 import svgwrite
 import textwrap
 
