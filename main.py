@@ -1,7 +1,5 @@
-import sys
 import svgwrite
 import textwrap
-
 
 class TreeNode:
     def __init__(self, text):
