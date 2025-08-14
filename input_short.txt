@@ -1,0 +1,48 @@
+--- config
+{
+    "WBSCode": True,
+    "horizontal_compression_ratio": 0.1,
+    "vertical_compression_ratio": 0.7,
+
+    "WBSPrefixes": [
+        ["leaf", "D", 0],
+        ["1", "X", 1],
+        ["non-leaf", "Y", 2]
+    ],
+
+    "NodeTextFormats": [
+        ["leaf", {"fill": "blue", "font_style": "italic"}, 0],
+        ["0", {"fill": "black", "font_weight": "bold", "font_size": "20"}, 1],
+        ["non-leaf", {"font_style": "normal"}, 2],
+    ],
+    
+    "vertical_leaf_stack": True,
+
+}
+--- data
+ROOT
+	A
+		(A.a)
+			(A.a.1)
+			(A.a.2)
+			(A.a.3)
+		(A.b)
+			(A.b.1)
+			(A.b.2)
+			(A.b.3)
+	B
+		(B.a)
+			(B.a.1)
+				(B.a.1.x)
+				(B.a.1.y)
+			(B.a.2)
+		(B.b)
+	C
+		(C.a)
+			(C.a.1)
+			(C.a.2)
+			(C.a.3)		
+		(C.b)
+			(C.b.1)
+			(C.b.2)
+			(C.b.3)

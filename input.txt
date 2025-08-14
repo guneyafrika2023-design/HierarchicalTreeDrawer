@@ -1,0 +1,34 @@
+Root of the Tree
+	Project Initiation
+		Objectives Definition
+			Stakeholder Interviews
+			Business Case Preparation
+		Scope Statement
+	Project Planning
+		Task Breakdown
+			Engineering Tasks
+				CAD Modeling
+				Simulation Setup
+			Procurement Tasks
+		Risk Assessment
+	Project Execution
+		Team Coordination
+			Weekly Sync Meetings
+			Slack Updates
+			Task Assignment
+		Deliverables Submission
+	Project Monitoring
+		Performance Tracking
+			Budget Analysis
+			Timeline Comparison
+		Quality Checks
+		Issue Resolution
+			Bug Fixing
+			Change Requests
+	Project Closure
+		Final Review
+			Customer Feedback
+			Internal Audit
+		Lessons Learned
+			Team Retrospective
+			Documentation Update

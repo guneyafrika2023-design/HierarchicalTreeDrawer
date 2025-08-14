@@ -1,0 +1,63 @@
+--- config
+{
+    "WBSCode": True,
+    "horizontal_compression_ratio": 0.1,
+    "vertical_compression_ratio": 0.7,
+
+    "WBSPrefixes": [
+        ["leaf", "D", 0],
+        ["1", "X", 1],
+        ["non-leaf", "Y", 2]
+    ],
+
+    "NodeTextFormats": [
+        ["leaf", {"fill": "blue", "font_style": "italic"}, 0],
+        ["0", {"fill": "black", "font_weight": "bold", "font_size": "20"}, 1],
+        ["non-leaf", {"font_style": "normal"}, 2],
+    ],
+    
+    "vertical_leaf_stack": True,
+
+}
+--- data
+Root of the Tree and its foundational elements
+	Project Initiation process overview and stakeholder onboarding
+		Objectives Definition covering key alignment topics and success indicators
+			Stakeholder Interviews for gathering in-depth qualitative feedback
+			Business Case Preparation with financial and operational projections
+		Scope Statement establishing project limits, assumptions and exclusions
+	Project Planning with milestones and phased task allocation
+		Task Breakdown across multiple functional teams and parallel streams
+			Engineering Tasks including prototype iterations and validation efforts
+				CAD Modeling of subsystem units and integration components
+				Simulation Setup reflecting realistic boundary conditions
+			Procurement Tasks involving vendor shortlisting and negotiations
+				CAD Modeling of subsystem units and integration components
+				Simulation Setup reflecting realistic boundary conditions
+				CAD Modeling of subsystem units and integration components
+				Simulation Setup reflecting realistic boundary conditions
+		Risk Assessment outlining potential delays and risk mitigation strategies
+	Project Execution ensuring cross-team accountability and reporting
+		Team Coordination methods and escalation mechanisms
+			Weekly Sync Meetings held on Mondays with shared agendas
+				hfsalh ksjdfh skdfh fhskhfksd kjsdhf skj fkjsdhfs rfıueuıh
+				foweeu weuhdwuıhd wudehwıehd slkjl jcljadll lakdjlasj
+				oeıwjod eıodjed dıeowwdj oıwedjoıjw doweıdewj doewoedıj oıdwej
+			Slack Updates used for asynchronous real-time collaboration
+			Task Assignment based on availability and expertise levels
+		Deliverables Submission adhering to review gates and documentation requirements
+	Project Monitoring tools and frequency of health status reports
+		Performance Tracking of timeline accuracy and resource utilization
+			Budget Analysis comparing forecast vs actuals
+			Timeline Comparison highlighting slippages and bottlenecks
+		Quality Checks involving audits, peer reviews and automated tools
+		Issue Resolution and triage via structured channels
+			Bug Fixing in collaboration with test and QA engineers
+			Change Requests processed via CR board and documented rationale
+	Project Closure checklist and formalization
+		Final Review incorporating customer satisfaction data and business KPIs
+			Customer Feedback sessions for sentiment and suggestions
+			Internal Audit covering scope, quality and compliance
+		Lessons Learned capturing best practices and anti-patterns
+			Team Retrospective involving all roles and external facilitators
+			Documentation Update for repository and institutional learning
